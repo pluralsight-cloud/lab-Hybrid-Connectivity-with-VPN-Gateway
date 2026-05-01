@@ -56,7 +56,7 @@
       "[parameters('vNets').vNet3]"
     ],
     "vNetCount": "[length(variables('vNetList'))]",
-    "gatewaySku": "VpnGw2",
+    "gatewaySku": "VpnGw2AZ",
     "gatewayType": "Vpn",
     "vpnType": "RouteBased",
     "vpnGatewayGeneration": "Generation2"
@@ -74,6 +74,11 @@
       "sku": {
         "name": "Standard"
       },
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "properties": {
         "publicIPAllocationMethod": "Static",
         "publicIPAddressVersion": "IPv4"
